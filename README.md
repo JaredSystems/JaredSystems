@@ -3,7 +3,7 @@
 
 **works (ordered by date desc):**
 
-* **[Marmot Systems](https://www.marmotsystems.com/)**: A Direct Store Delivery (DSD) and B2B solution for companies. 
+* **[Marmot Systems](https://www.marmotsystems.com/)**: A Direct Store Delivery (DSD) and B2B solution for distribution companies. 
 
 * **[Galaxity Learning](https://www.galaxitylearning.com/signin)** (inactive): An automated AI math tutoring app integrated into school LMS systems. (looking to open source)
 
